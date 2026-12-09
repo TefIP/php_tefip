@@ -4,8 +4,15 @@
 /.php-cs-fixer.cache
 /coverage/
 /build/
-
-.claude/
+*.log
+.env
 .idea/
 .vscode/
 .DS_Store
+
+# Claude
+.claude/
+
+# Agent plans
+docs/superpowers/
+.superpowers/

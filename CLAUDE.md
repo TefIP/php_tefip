@@ -131,5 +131,8 @@ with real charges.
 
 ## Git
 
-- Commit only when asked. Title only, gitmoji, English (`:sparkles: add log stream`). No body, no co-author.
+- Commit only when asked. One title line, `:emoji: type: summary` in English (`:sparkles: add: log stream`), no
+  body, no co-author.
 - Never rewrite history or force-push without being asked.
+- SemVer. Release: update `CHANGELOG.md`, `composer check`, then tag `vX.Y.Z` and push the tag (only when asked);
+  Packagist reads the version from the tag.
